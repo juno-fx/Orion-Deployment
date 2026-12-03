@@ -3,9 +3,9 @@
 
 [Read the full documentation here](https://juno-fx.github.io/Orion-Documentation/genesis6.2.1-orion4.10.0)
 
-## Deployment Chart v4.10.0
+## Orion Workspace Deployment Chart v4.10.0
 
-This deployment chart includes the release images for Genesis (v6.9.1), Titan (v2.2.3), Terra (v4.1.1), Metrics Gatherer (v1.1.0), and Rhea (v1.2.3).
+This deployment chart includes the release images for Hubble (v6.10.1), Kuiper (v4.8.0), and Rhea (v1.2.3).
 
 See all the latest feature changes via our Changelogs [here](https://juno-fx.github.io/Orion-Documentation/genesis6.2.1-orion4.10.0/changelogs/feature/#2026-11-20)
 
