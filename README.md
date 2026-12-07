@@ -1,15 +1,15 @@
 
-![Orion Logo](https://juno-fx.github.io/Orion-Documentation/genesis6.2.1-orion4.10.0/assets/logos/orion/orion-dark.png)
+![Orion Logo](https://juno-fx.github.io/Orion-Documentation/genesis6.3.0-orion4.11.0/assets/logos/orion/orion-dark.png)
 
-[Read the full documentation here](https://juno-fx.github.io/Orion-Documentation/genesis6.2.1-orion4.10.0)
+[Read the full documentation here](https://juno-fx.github.io/Orion-Documentation/genesis6.3.0-orion4.11.0)
 
-## Orion Workspace Deployment Chart v4.10.0
+## Orion Workspace Deployment Chart v4.11.0
 
-This deployment chart includes the release images for Hubble (v6.10.1), Kuiper (v4.8.0), and Rhea (v1.2.3).
+This deployment chart includes the release images for Hubble (v6.11.0), Kuiper (v4.8.0), and Rhea (v1.2.3).
 
-See all the latest feature changes via our Changelogs [here](https://juno-fx.github.io/Orion-Documentation/genesis6.2.1-orion4.10.0/changelogs/feature/#2026-11-20)
+See all the latest feature changes via our Changelogs [here](https://juno-fx.github.io/Orion-Documentation/genesis6.3.0-orion4.11.0/changelogs/feature/#2026-12-07)
 
-A summary of all deprecations, migration steps between major versions and addressed security vulnerabilities is kept [in our technical changelog here](https://juno-fx.github.io/Orion-Documentation/genesis6.2.1-orion4.10.0/changelogs/technical/#2026-11-20-orion-admin-v621-orion-workspaces-v4100).
+A summary of all deprecations, migration steps between major versions and addressed security vulnerabilities is kept [in our technical changelog here](https://juno-fx.github.io/Orion-Documentation/genesis6.3.0-orion4.11.0/changelogs/technical/#2026-12-07-orion-admin-v630-orion-workspaces-v4110).
 
 ---
 
