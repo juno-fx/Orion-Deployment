@@ -29,6 +29,13 @@ Gateway API resources are not included in this chart but can be used by pointing
 
 ---
 
+## Hubble Environment Variables
+
+Plain values can be set with `hubble.env`. Sensitive values (such as auth credentials) can be kept out of your values file by storing them in a Secret named `orion-env` in the release namespace. Each of its keys becomes an environment variable. The Secret is optional: if it does not exist, Hubble starts without it.
+If a key is set in both places, `hubble.env` wins. Variables the chart sets itself (such as `NEXTAUTH_URL` and `GENESIS_NAMESPACE`) also override the Secret. Restart the hubble deployment after creating or changing the Secret, as running pods do not pick up the new values.
+
+---
+
 ## Testing
 
 All tests run on a local Kind cluster. They provision the full stack -- Kind cluster, ingress controller, ArgoCD v2.10.16, Genesis (from GitHub), and the Orion chart -- then validate the deployment.
