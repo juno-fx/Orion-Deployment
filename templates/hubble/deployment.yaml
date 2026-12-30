@@ -75,6 +75,10 @@ spec:
                   fieldPath: metadata.namespace
             - name: GENESIS_NAMESPACE
               value: "{{ $genesisNamespace }}"
+          envFrom:
+            - secretRef:
+                name: orion-env
+                optional: true
           resources:
             {{- toYaml .Values.hubble.resources | nindent 12 }}
           ports:
